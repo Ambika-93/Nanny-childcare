@@ -1,0 +1,6 @@
+{
+  "name": "Nanny Child Care",
+  "description": "A premium, secure mobile-responsive web application connecting parents with trusted, CPR-certified, background-checked nanny and childcare services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
